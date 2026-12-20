@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleExecutable</key><string>CallRecorder</string>
+    <key>CFBundleIdentifier</key><string>ai.exique.call-recorder</string>
+    <key>CFBundleName</key><string>Audio Recorder</string>
+    <key>CFBundleDisplayName</key><string>Audio Recorder</string>
+    <key>CFBundleShortVersionString</key><string>0.4.7</string>
+    <key>CFBundleVersion</key><string>12</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSMicrophoneUsageDescription</key><string>Record your microphone in local audio recordings and voice memos. Audio stays on this Mac.</string>
+    <key>NSAudioCaptureUsageDescription</key><string>Record the selected app’s audio on the right channel. Audio stays on this Mac.</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSHumanReadableCopyright</key><string>Copyright © 2026 Jonas Emil Gantner. MIT License.</string>
+</dict></plist>
